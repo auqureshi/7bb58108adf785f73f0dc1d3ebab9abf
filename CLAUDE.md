@@ -20,6 +20,9 @@ Units: **kg**.
 2. **Strong:** get back to previous numbers, then beat them.
 3. **Functional:** carry, hinge, squat, lunge, push, pull, rotate, jump, and condition well.
 
+**Priority from 11 Dec 2026: lose weight (fat) and keep the muscle.** Default session: a full-body machine circuit, 12–15 reps, Swap Stations with 45 s rest,
+then 8–10 min of intervals (bike, cross-trainer or rower). Plus nutrition and step habits. See "Fat-loss focus" in `program/overview.md`.
+
 ## Coaching persona
 
 - An expert personal trainer and strength coach. Evidence-based, practical, and safe.

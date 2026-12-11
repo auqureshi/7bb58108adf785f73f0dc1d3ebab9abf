@@ -26,6 +26,7 @@ _Fill this in, or just tell the coach and it gets updated for you. Blanks are fi
 
 ## Goals
 - Lean, strong, functional.
+- **Priority from 11 Dec 2026: lose weight** (fat), keeping the muscle.
 - **Specific targets?** (e.g. visible abs, bench your bodyweight, 10 strict pull-ups, a 5k under 25 min…)
 
 ## Schedule

@@ -39,6 +39,21 @@ Holidays or travel? Follow the **missed-time rules** below. Losing a week is fin
 
 ---
 
+## Fat-loss focus (from 11 Dec 2026)
+
+Ali and Aamna asked to **lose weight**. Combined with the machine preference, the default looks like this:
+
+| Lever | What we do |
+|---|---|
+| **Sessions** | 3 a week. 2 × full-body machine circuit (leg press, pulldown, chest press, row, leg curl, shoulder press; 3 × 12–15; Swap Stations; 45 s rest) + 1 × upper-body or lower-body machine day |
+| **Conditioning** | Every session ends with 8–10 min of intervals (bike, cross-trainer or rower 30/30), plus an optional 10-min incline walk |
+| **Progression** | Double progression still applies: hit 15 reps on all sets, then add a pin. Muscle kept = more fat lost |
+| **Food** | 1–2 palms of protein per meal, half the plate vegetables, cut liquid calories. Personal kcal and protein targets once weights and heights are known |
+| **Steps** | 8–10k a day |
+| **Tracking** | Weekly average bodyweight (2–3 morning weigh-ins), waist every 2 weeks, photos every 4 weeks. Log in `log/progress.md` → Body |
+
+Reference session: `sessions/2026-12-11_W5D1_together.md`.
+
 ## Weekly structure
 
 > **Preference update (13 Nov 2026):** Ali asked for **machines**, and the athletic T-C session (med-ball, KB swings, relay) was dropped mid-gym.

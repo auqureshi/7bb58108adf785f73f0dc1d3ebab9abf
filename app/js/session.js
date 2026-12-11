@@ -6,103 +6,119 @@ window.ATHLETES = [
 ];
 
 window.SESSION = {
-  id: '2026-11-21_W2S1',
-  week: 2, num: 1,
-  date: '2026-11-21', dateLabel: 'Sat 21 Nov 2026',
-  title: 'Shoulders & Back',
-  type: 'Together', template: 'Upper body · machines & cables', phase: 'Phase 1 · Re-Entry',
-  minutes: 50, rpe: '7',
-  brief: 'No legs today. Shoulders get paired with back, because pressing and pulling in the same session keeps your shoulders healthy and builds the V-shape. Ali, Predrag ran back-and-shoulder days the same way. Only shoulders and back today, with an optional boxing finish.',
-  jobs: ['Press: shoulder machine + side raises', 'Pull: pulldown + row', 'Rear shoulders + lower back', 'Optional: box it out'],
-  note: 'Week 2 effort is RPE 7: stop each set with about 3 reps left. If this is your first session since Fri 13 Nov, keep it at RPE 6 today (about 4 left).',
+  id: '2026-12-11_W5S1',
+  week: 5, num: 1,
+  date: '2026-12-11', dateLabel: 'Fri 11 Dec 2026',
+  title: 'Burn & Build',
+  type: 'Together', template: 'Machines · full-body fat-loss circuit', phase: 'Restart · fat-loss focus',
+  minutes: 55, rpe: '7',
+  brief: 'New focus: lose weight and keep your muscle. In the gym that means full-body sessions on machines with short rests, so your heart rate stays up, and a hard cardio finish. Lifting keeps the muscle while you lose fat. Most of the fat loss itself comes from food and daily steps, so read the tips at the bottom.',
+  jobs: ['Full body, short rests', 'Machine Day weights (or a bit less)', 'Bike intervals', 'Optional: 10-min incline walk'],
+  note: 'Back after a break? If it’s been 2+ weeks since you last trained, take about 10% off your old weights and stop each set with 4 reps left. Otherwise stop with about 3 left.',
   warmup: {
-    minutes: 7,
-    cardio: '5 min easy incline walk or cross-trainer, side by side.',
+    minutes: 5,
+    cardio: '3 min easy bike or incline walk, side by side.',
     items: [
       { ex: 'band-pull-apart', dose: '× 15' },
-      { ex: 'cat-cow', dose: '× 6' },
-      { ex: 'inchworm', dose: '× 4' },
-      { ex: 'dead-bug', dose: '5 / side' }
+      { ex: 'bodyweight-squat', dose: '× 10' },
+      { ex: 'inchworm', dose: '× 4' }
     ]
   },
   blocks: [
     {
-      id: 'A', format: 'Swap Stations', rounds: 3, minutes: 10, rest: 75,
-      how: 'One of you on the shoulder press, the other on the lat pulldown, then swap. Rest about 60–90 s.',
-      note: 'Before the first working set of each, do one light set of 10 to warm up the joint.',
+      id: 'A', format: 'Swap Stations', rounds: 3, minutes: 9, rest: 45,
+      how: 'One of you on the leg press, the other on the lat pulldown, then swap straight away. Rest only 45 s after each round: short rests keep the calorie burn up.',
       items: [
-        { code: 'A1', ex: 'shoulder-press-machine', sets: 3, reps: '10', rpe: '7', unit: 'kg (pin)',
-          past: { ali: 'Predrag days: barbell press ~30 kg × 4 sets' },
-          tip: { ali: 'Start at your Machine Day (13 Nov) weight. If 12 reps felt easy then, go one pin up', aamna: 'Start at your Machine Day (13 Nov) weight. If 12 reps felt easy then, go one pin up' } },
-        { code: 'A2', ex: 'lat-pulldown', sets: 3, reps: '10', rpe: '7', unit: 'kg',
-          start: { ali: '40' }, past: { ali: 'Predrag days: 45 kg × 12 × 4' },
-          tip: { aamna: 'Machine Day weight, or one pin up. Hold the bar at your chest for 1 s' } }
+        { code: 'A1', ex: 'leg-press', sets: 3, reps: '12–15', rpe: '7', unit: 'kg (plates or pin)',
+          start: { ali: '45' }, past: { ali: 'Machine Day guess: 50 kg · Predrag days: 55 kg × 10' },
+          tip: { aamna: 'Your Machine Day weight. After a break, go a little lighter for set 1' } },
+        { code: 'A2', ex: 'lat-pulldown', sets: 3, reps: '12–15', rpe: '7', unit: 'kg',
+          start: { ali: '35' }, past: { ali: 'Predrag days: 45 kg × 12 × 4' },
+          tip: { aamna: 'Your Machine Day weight. Hold the bar at your chest for 1 s' } }
       ]
     },
     {
-      id: 'B', format: 'Swap Stations', rounds: 3, minutes: 10, rest: 60,
-      how: 'Seated row and lateral raises, then swap. Rest about 60 s.',
+      id: 'B', format: 'Swap Stations', rounds: 3, minutes: 9, rest: 45,
+      how: 'Chest press and seated row, swap straight away, then rest 45 s.',
       items: [
-        { code: 'B1', ex: 'cable-row', sets: 3, reps: '10', rpe: '7', unit: 'kg',
-          start: { ali: '40' }, past: { ali: 'Predrag days: 45 kg × 12 × 3' },
-          tip: { aamna: 'Machine Day weight, or one pin up. Chest tall, no rocking' } },
-        { code: 'B2', ex: 'lateral-raise', sets: 3, reps: '12–15', rpe: '7', unit: 'kg (each DB)',
-          start: { ali: '6' }, past: { ali: 'Predrag days: 4 kg × 15, elbows up' },
-          tip: { aamna: 'Start with 2–4 kg. Lead with your elbows, stop at shoulder height' } }
+        { code: 'B1', ex: 'chest-press-machine', sets: 3, reps: '12–15', rpe: '7', unit: 'kg (pin)',
+          tip: { ali: 'Machine Day pin, or one lighter after a break', aamna: 'Machine Day pin, or one lighter after a break' } },
+        { code: 'B2', ex: 'cable-row', sets: 3, reps: '12–15', rpe: '7', unit: 'kg',
+          start: { ali: '35' }, past: { ali: 'Predrag days: 45 kg × 12 × 3' },
+          tip: { aamna: 'Machine Day weight. Chest tall, no rocking' } }
       ]
     },
     {
-      id: 'C', format: 'Swap Stations', rounds: 3, minutes: 10, rest: 60,
-      how: 'Face pull and back extension, then swap. Rest about 60 s.',
+      id: 'C', format: 'Swap Stations', rounds: 3, minutes: 9, rest: 45,
+      how: 'Leg curl and shoulder press, swap straight away, then rest 45 s.',
       items: [
-        { code: 'C1', ex: 'face-pull', sets: 3, reps: '15', rpe: '7', unit: 'kg',
-          tip: { ali: 'Light and strict: the back of your shoulders does the work', aamna: 'Light and strict: the back of your shoulders does the work' } },
-        { code: 'C2', ex: 'back-extension', sets: 3, reps: '12', rpe: '7', unit: 'kg plate at chest (blank = bodyweight)',
-          past: { ali: 'Predrag days: 12 × 3 to finish back day' },
-          tip: { ali: 'Bodyweight, or hold a 5–10 kg plate if it felt easy on 8 Nov', aamna: 'Bodyweight, like on 8 Nov. Squeeze your glutes to come up, don\u2019t over-arch' } }
+        { code: 'C1', ex: 'leg-curl', sets: 3, reps: '12–15', rpe: '7', unit: 'kg (pin)',
+          tip: { ali: 'Squeeze 1 s, lower slowly', aamna: 'Squeeze 1 s, lower slowly' } },
+        { code: 'C2', ex: 'shoulder-press-machine', sets: 3, reps: '12–15', rpe: '7', unit: 'kg (pin)',
+          tip: { ali: 'Back flat on the pad. Machine Day pin or one lighter', aamna: 'Back flat on the pad. Machine Day pin or one lighter' } }
       ]
     }
   ],
   finisher: {
-    type: 'intervals', name: 'Predrag Rounds', ex: 'shadow-boxing', rpe: '7',
-    sets: 2, rounds: 3, setRest: 60,
+    type: 'intervals', name: 'Fat-Burn Bike', ex: 'bike', rpe: '8',
+    sets: 1, rounds: 8, setRest: 0,
     segments: [
-      { label: 'Jab–cross', secs: 20 },
-      { label: 'Uppercuts', secs: 20 },
-      { label: 'Hooks', secs: 20 },
-      { label: 'Rest', secs: 10, rest: true }
+      { label: 'Hard', secs: 30 },
+      { label: 'Easy', secs: 30, rest: true }
     ],
-    how: 'Optional. Shoulder-endurance cardio: shadow-box side by side. Two high beeps mean punch, one low beep means rest.',
-    pace: 'Fast hands, light feet, breathe out on every punch.',
-    alt: 'Shoulders cooked? Do 1 set instead of 2.'
+    how: 'Two bikes side by side: 30 s hard, 30 s easy, 8 rounds. The app beeps at every switch.',
+    pace: 'Hard means heavy resistance and fast legs, at a pace you can hold for the whole 30 s.',
+    alt: 'Knees not happy? Use the cross-trainer or rower with the same timing.'
   },
   cooldown: {
     minutes: 4,
     items: [
       { ex: 'chest-stretch', dose: '30 s / side' },
-      { ex: 'childs-pose', dose: '45 s, reach to each side' }
+      { ex: 'hip-flexor-stretch', dose: '30 s / side' },
+      { ex: 'childs-pose', dose: '45 s' }
     ],
-    extra: 'Then 5 slow breaths.'
+    extra: 'Optional extra: 10 min incline walk at chatting pace (treadmill 8–12% incline). It adds easy fat-burning time without making you sore.'
   },
-  planB: 'Short on time (35 min): warm-up, Blocks A and B (3 rounds each), then Block C × 2. Skip the boxing.',
+  planB: 'Short on time (35 min): warm-up, Blocks A and B, then 5 rounds of the bike.',
   swaps: [
-    ['Shoulder press machine', 'Seated DB shoulder press'],
+    ['Leg press', 'Hack squat or Smith machine squat'],
     ['Lat pulldown', 'Assisted pull-up machine'],
-    ['Seated cable row', 'Chest-supported row machine, or 1-arm DB row'],
-    ['Lateral raise (DB)', 'Cable lateral raise, or the lateral raise machine'],
-    ['Face pull', 'Rear-delt fly machine (reverse pec deck)'],
-    ['Back extension', 'Reverse hyper machine, or a straight-arm cable pulldown 3 × 12']
+    ['Chest press machine', 'Pec deck or DB bench press'],
+    ['Seated cable row', 'Chest-supported row machine'],
+    ['Leg curl', 'Lying leg curl'],
+    ['Shoulder press machine', 'Seated DB shoulder press'],
+    ['Bike', 'Cross-trainer or rower, same timing']
   ],
   after: [
-    'Write down the pin or weight for every exercise. That’s your number to beat next time.',
-    'Send the coach your report (Build my report). No lifts are logged yet, so your first PRs are waiting.',
-    'Next session: legs are fresh, so make it a lower-body or full-body machine day.'
+    'Fat loss is mostly food and steps. At every meal: 1–2 palm-sized portions of protein and half a plate of vegetables. Cut liquid calories (juice, soft drinks, sweet coffees and teas). Walk 8–10k steps a day.',
+    'Weigh yourselves 2–3 mornings a week and track the weekly average, not single days. Measure your waist every 2 weeks.',
+    'Send the coach your report from today, plus each of your current weight and height, for personal calorie and protein targets.'
   ],
-  next: 'Next: a leg-focused machine day (leg press, leg curl, leg extension, plus a little core).'
+  next: 'Aim for 3 sessions a week: two of these full-body circuits and one upper-body or lower-body machine day, plus daily walks.'
 };
 
 /* Earlier sessions, kept so an unsent report can still be built from logs saved on the phone. */
 window.PAST_SESSIONS = [
+  {
+    id: '2026-11-21_W2S1', week: 2, num: 1, type: 'Together', dateLabel: 'Sat 21 Nov 2026', title: 'Shoulders & Back',
+    warmup: { items: [1, 2, 3, 4] },
+    cooldown: { items: [1, 2] },
+    blocks: [
+      { items: [
+        { code: 'A1', ex: 'shoulder-press-machine', sets: 3, reps: '10', unit: 'kg (pin)' },
+        { code: 'A2', ex: 'lat-pulldown', sets: 3, reps: '10', unit: 'kg' }
+      ] },
+      { items: [
+        { code: 'B1', ex: 'cable-row', sets: 3, reps: '10', unit: 'kg' },
+        { code: 'B2', ex: 'lateral-raise', sets: 3, reps: '12–15', unit: 'kg (each DB)' }
+      ] },
+      { items: [
+        { code: 'C1', ex: 'face-pull', sets: 3, reps: '15', unit: 'kg' },
+        { code: 'C2', ex: 'back-extension', sets: 3, reps: '12', unit: 'kg plate at chest (blank = bodyweight)' }
+      ] }
+    ],
+    finisher: { type: 'intervals', name: 'Predrag Rounds', sets: 2, rounds: 3 }
+  },
   {
     id: '2026-11-13_W1S4m', week: 1, num: 4, type: 'Together', dateLabel: 'Fri 13 Nov 2026', title: 'Machine Day',
     warmup: { items: [1, 2, 3, 4] },
@@ -209,7 +225,7 @@ window.PAST_SESSIONS = [
 ];
 
 window.PLAN = {
-  currentWeek: 2,
+  currentWeek: 5,
   weeks: [
     { w: 1, dates: '7–15 Nov', phase: 'reentry', note: 'Kickoff · RPE 6' },
     { w: 2, dates: '16–22 Nov', phase: 'reentry', note: 'RPE 7 · benchmarks' },
@@ -236,10 +252,10 @@ window.PLAN = {
 };
 
 window.PROGRESS = {
-  updated: '2026-11-21',
+  updated: '2026-12-11',
   sessions: { ali: 2, aamna: 2, together: 2 },
   streakWeeks: { ali: 0, aamna: 0 },
   prs: { ali: 0, aamna: 0 },
-  history: 'Ali\u2019s Predrag notes (Dec 2021 to Dec 2022) are saved. Marks to beat: 5 strict pull-ups, lat pulldown 45 kg × 12.',
-  nextMilestone: 'Send your reports: no lifts are logged yet. Confirmed so far: 2 sessions each. Tell the coach about 10 and 13 Nov and any sessions since'
+  history: 'New priority from 11 Dec: lose weight and keep muscle. Full-body machine circuits, intervals, protein, steps.',
+  nextMilestone: 'Send today\u2019s report plus your weight and height, so the coach can set calorie and protein targets and log your first PRs'
 };

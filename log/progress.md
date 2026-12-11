@@ -13,7 +13,7 @@ _Updated by the coach after every session. Compete with your past self, never wi
 | Current week streak | — | — |
 | PRs this block | 0 | 0 |
 
-**Now:** Phase 1 (Re-Entry) · Week 1 · S1 (Sat) and S2 (Sun) done; Aamna solo (Tue) not confirmed. S4 together Fri 13 Nov. Numbers for all sessions still to come.
+**Now:** Calendar Week 5 (Build) · **Restart on Fri 11 Dec with a new priority: weight loss.** Confirmed so far: 2 sessions each (7 and 8 Nov). Sessions on 10, 13 and 21 Nov and anything since are not confirmed. No numbers logged yet.
 
 ---
 
@@ -45,7 +45,8 @@ _Updated by the coach after every session. Compete with your past self, never wi
 | 2 | 2026-11-08 | W1 S2 · T-B "Round Two" (back-to-back day version) | Both | — | ✅ Done. Back extension replaced hip thrust. Numbers still to come | [link](../sessions/2026-11-08_W1D2_together.md) |
 | 3 | 2026-11-10 | W1 S3 · Solo "Solo Strong" (T-C, solo version) | Aamna | — | _not confirmed yet_. PDF shared | [link](../sessions/2026-11-10_W1D3_solo-aamna.md) |
 | 4 | 2026-11-13 | W1 S4 · "Machine Day" (replaced T-C "Tag Team" at the gym) | Both | — | _not confirmed yet_ | [link](../sessions/2026-11-13_W1D4_together.md) |
-| 5 | 2026-11-21 | W2 S1 · "Shoulders & Back" (upper body, no legs, machines) | Both | — | _planned_ | [link](../sessions/2026-11-21_W2D1_together.md) |
+| 5 | 2026-11-21 | W2 S1 · "Shoulders & Back" (upper body, no legs, machines) | Both | — | _not confirmed yet_ | [link](../sessions/2026-11-21_W2D1_together.md) |
+| 6 | 2026-12-11 | W5 S1 · "Burn & Build" (full-body fat-loss machine circuit) | Both | — | _planned_. Restart after a gap; new fat-loss priority | [link](../sessions/2026-12-11_W5D1_together.md) |
 
 ---
 
