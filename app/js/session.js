@@ -6,18 +6,19 @@ window.ATHLETES = [
 ];
 
 window.SESSION = {
-  id: '2026-12-11_W5S1',
-  week: 5, num: 1,
-  date: '2026-12-11', dateLabel: 'Fri 11 Dec 2026',
-  title: 'Burn & Build',
-  type: 'Together', template: 'Machines · full-body fat-loss circuit', phase: 'Restart · fat-loss focus',
-  minutes: 55, rpe: '7',
-  brief: 'New focus: lose weight and keep your muscle. In the gym that means full-body sessions on machines with short rests, so your heart rate stays up, and a hard cardio finish. Lifting keeps the muscle while you lose fat. Most of the fat loss itself comes from food and daily steps, so read the tips at the bottom.',
-  jobs: ['Full body, short rests', 'Machine Day weights (or a bit less)', 'Bike intervals', 'Optional: 10-min incline walk'],
-  note: 'Back after a break? If it’s been 2+ weeks since you last trained, take about 10% off your old weights and stop each set with 4 reps left. Otherwise stop with about 3 left.',
+  id: '2026-12-12_W5S2_ali',
+  week: 5, num: 2,
+  date: '2026-12-12', dateLabel: 'Sat 12 Dec 2026',
+  title: 'Heavy Day',
+  athletes: ['ali'],
+  type: 'Solo · Ali', template: 'Strength · machines + dumbbells', phase: 'Week 5 · strength',
+  minutes: 50, rpe: '7', restSecs: 120,
+  brief: 'Yesterday was the volume day: 12–15 reps with short rests. Today is the strength day: the same muscles, heavier, fewer reps, longer rests. Training both ways is how you get stronger and leaner at the same time. Everything here is safe to do alone, with no barbell that needs a spotter.',
+  jobs: ['Heavy leg press', 'Pull-up baseline', 'Heavy DB bench', 'Rest 2 min, lift with intent'],
+  note: 'Strength rules: before the first set of each exercise, do 2 lighter warm-up sets (about 50% × 10, then 75% × 5). Working sets stop with about 2–3 reps left. Rest 2 min: the rest button is set to 120 s today. Very sore from yesterday? Use Plan B.',
   warmup: {
-    minutes: 5,
-    cardio: '3 min easy bike or incline walk, side by side.',
+    minutes: 7,
+    cardio: '5 min easy bike or rower.',
     items: [
       { ex: 'band-pull-apart', dose: '× 15' },
       { ex: 'bodyweight-squat', dose: '× 10' },
@@ -26,50 +27,40 @@ window.SESSION = {
   },
   blocks: [
     {
-      id: 'A', format: 'Swap Stations', rounds: 3, minutes: 9, rest: 45,
-      how: 'One of you on the leg press, the other on the lat pulldown, then swap straight away. Rest only 45 s after each round: short rests keep the calorie burn up.',
+      id: 'A', format: 'Heavy sets', rounds: 4, minutes: 12, rest: 120,
+      how: '2 warm-up sets, then 4 working sets. Rest 2 min between working sets.',
       items: [
-        { code: 'A1', ex: 'leg-press', sets: 3, reps: '12–15', rpe: '7', unit: 'kg (plates or pin)',
-          start: { ali: '45' }, past: { ali: 'Machine Day guess: 50 kg · Predrag days: 55 kg × 10' },
-          tip: { aamna: 'Your Machine Day weight. After a break, go a little lighter for set 1' } },
-        { code: 'A2', ex: 'lat-pulldown', sets: 3, reps: '12–15', rpe: '7', unit: 'kg',
-          start: { ali: '35' }, past: { ali: 'Predrag days: 45 kg × 12 × 4' },
-          tip: { aamna: 'Your Machine Day weight. Hold the bar at your chest for 1 s' } }
+        { code: 'A1', ex: 'leg-press', sets: 4, reps: '6–8', rpe: '7', unit: 'kg (plates or pin)',
+          start: { ali: '60' }, past: { ali: 'Predrag days: 55 kg × 10' },
+          tip: { ali: 'Rule of thumb: about 20–25% more than yesterday’s 12–15-rep weight' } }
       ]
     },
     {
-      id: 'B', format: 'Swap Stations', rounds: 3, minutes: 9, rest: 45,
-      how: 'Chest press and seated row, swap straight away, then rest 45 s.',
+      id: 'B', format: 'Superset', rounds: 4, minutes: 15, rest: 90,
+      how: 'Pull-up, rest 90 s, DB bench, rest 90 s. That’s 1 round. Alternating lets each muscle rest while the other works.',
       items: [
-        { code: 'B1', ex: 'chest-press-machine', sets: 3, reps: '12–15', rpe: '7', unit: 'kg (pin)',
-          tip: { ali: 'Machine Day pin, or one lighter after a break', aamna: 'Machine Day pin, or one lighter after a break' } },
-        { code: 'B2', ex: 'cable-row', sets: 3, reps: '12–15', rpe: '7', unit: 'kg',
-          start: { ali: '35' }, past: { ali: 'Predrag days: 45 kg × 12 × 3' },
-          tip: { aamna: 'Machine Day weight. Chest tall, no rocking' } }
+        { code: 'B1', ex: 'pull-up', sets: 4, reps: '4–6', rpe: '7', unit: 'kg assistance (blank = strict)',
+          variants: ['Strict', 'Assisted machine', 'Band-assisted', 'Slow negatives (3–5 s down)'],
+          past: { ali: 'Predrag days: 5 strict × 4 sets (Mar 2022)' },
+          tip: { ali: 'Strict if you can get 4 clean reps. Otherwise use the lightest assistance that gives you 5' } },
+        { code: 'B2', ex: 'db-bench', sets: 4, reps: '6–8', rpe: '7', unit: 'kg (each DB)',
+          start: { ali: '16' }, past: { ali: 'Predrag days: barbell bench 40 kg' },
+          tip: { ali: 'Alone, dumbbells are safer than a barbell: you can set them down any time' } }
       ]
     },
     {
-      id: 'C', format: 'Swap Stations', rounds: 3, minutes: 9, rest: 45,
-      how: 'Leg curl and shoulder press, swap straight away, then rest 45 s.',
+      id: 'C', format: 'Superset', rounds: 3, minutes: 10, rest: 90,
+      how: 'Seated row, rest 60–90 s, shoulder press, rest 60–90 s.',
       items: [
-        { code: 'C1', ex: 'leg-curl', sets: 3, reps: '12–15', rpe: '7', unit: 'kg (pin)',
-          tip: { ali: 'Squeeze 1 s, lower slowly', aamna: 'Squeeze 1 s, lower slowly' } },
-        { code: 'C2', ex: 'shoulder-press-machine', sets: 3, reps: '12–15', rpe: '7', unit: 'kg (pin)',
-          tip: { ali: 'Back flat on the pad. Machine Day pin or one lighter', aamna: 'Back flat on the pad. Machine Day pin or one lighter' } }
+        { code: 'C1', ex: 'cable-row', sets: 3, reps: '8', rpe: '7', unit: 'kg',
+          start: { ali: '45' }, past: { ali: 'Predrag days: 45 kg × 12 × 3' },
+          tip: { ali: 'Heavier than yesterday. Chest tall, no rocking' } },
+        { code: 'C2', ex: 'shoulder-press-machine', sets: 3, reps: '8', rpe: '7', unit: 'kg (pin)',
+          tip: { ali: 'Yesterday’s pin plus 1–2' } }
       ]
     }
   ],
-  finisher: {
-    type: 'intervals', name: 'Fat-Burn Bike', ex: 'bike', rpe: '8',
-    sets: 1, rounds: 8, setRest: 0,
-    segments: [
-      { label: 'Hard', secs: 30 },
-      { label: 'Easy', secs: 30, rest: true }
-    ],
-    how: 'Two bikes side by side: 30 s hard, 30 s easy, 8 rounds. The app beeps at every switch.',
-    pace: 'Hard means heavy resistance and fast legs, at a pace you can hold for the whole 30 s.',
-    alt: 'Knees not happy? Use the cross-trainer or rower with the same timing.'
-  },
+  finisher: null,
   cooldown: {
     minutes: 4,
     items: [
@@ -77,28 +68,46 @@ window.SESSION = {
       { ex: 'hip-flexor-stretch', dose: '30 s / side' },
       { ex: 'childs-pose', dose: '45 s' }
     ],
-    extra: 'Optional extra: 10 min incline walk at chatting pace (treadmill 8–12% incline). It adds easy fat-burning time without making you sore.'
+    extra: 'Optional, for the fat-loss goal: 10 min incline walk at chatting pace.'
   },
-  planB: 'Short on time (35 min): warm-up, Blocks A and B, then 5 rounds of the bike.',
+  planB: 'Sore or short on time (30 min): Block A (3 sets) and Block B (3 rounds). Skip Block C.',
   swaps: [
     ['Leg press', 'Hack squat or Smith machine squat'],
-    ['Lat pulldown', 'Assisted pull-up machine'],
-    ['Chest press machine', 'Pec deck or DB bench press'],
+    ['Pull-up', 'Lat pulldown 4 × 6–8, heavy'],
+    ['DB bench press', 'Chest press machine, or Smith bench with the safeties set'],
     ['Seated cable row', 'Chest-supported row machine'],
-    ['Leg curl', 'Lying leg curl'],
-    ['Shoulder press machine', 'Seated DB shoulder press'],
-    ['Bike', 'Cross-trainer or rower, same timing']
+    ['Shoulder press machine', 'Seated DB shoulder press']
   ],
   after: [
-    'Fat loss is mostly food and steps. At every meal: 1–2 palm-sized portions of protein and half a plate of vegetables. Cut liquid calories (juice, soft drinks, sweet coffees and teas). Walk 8–10k steps a day.',
-    'Weigh yourselves 2–3 mornings a week and track the weekly average, not single days. Measure your waist every 2 weeks.',
-    'Send the coach your report from today, plus each of your current weight and height, for personal calorie and protein targets.'
+    'Log every working set as weight × reps. Today’s top sets become your strength baselines.',
+    'Protein at every meal, and get your steps in.',
+    'Send the coach the report (Build my report), plus yesterday’s if you haven’t yet.'
   ],
-  next: 'Aim for 3 sessions a week: two of these full-body circuits and one upper-body or lower-body machine day, plus daily walks.'
+  next: 'Next together session: the full-body fat-loss circuit with Aamna, using yesterday’s weights plus a little.'
 };
 
 /* Earlier sessions, kept so an unsent report can still be built from logs saved on the phone. */
 window.PAST_SESSIONS = [
+  {
+    id: '2026-12-11_W5S1', week: 5, num: 1, type: 'Together', dateLabel: 'Fri 11 Dec 2026', title: 'Burn & Build',
+    warmup: { items: [1, 2, 3] },
+    cooldown: { items: [1, 2, 3] },
+    blocks: [
+      { items: [
+        { code: 'A1', ex: 'leg-press', sets: 3, reps: '12–15', unit: 'kg (plates or pin)' },
+        { code: 'A2', ex: 'lat-pulldown', sets: 3, reps: '12–15', unit: 'kg' }
+      ] },
+      { items: [
+        { code: 'B1', ex: 'chest-press-machine', sets: 3, reps: '12–15', unit: 'kg (pin)' },
+        { code: 'B2', ex: 'cable-row', sets: 3, reps: '12–15', unit: 'kg' }
+      ] },
+      { items: [
+        { code: 'C1', ex: 'leg-curl', sets: 3, reps: '12–15', unit: 'kg (pin)' },
+        { code: 'C2', ex: 'shoulder-press-machine', sets: 3, reps: '12–15', unit: 'kg (pin)' }
+      ] }
+    ],
+    finisher: { type: 'intervals', name: 'Fat-Burn Bike', sets: 1, rounds: 8 }
+  },
   {
     id: '2026-11-21_W2S1', week: 2, num: 1, type: 'Together', dateLabel: 'Sat 21 Nov 2026', title: 'Shoulders & Back',
     warmup: { items: [1, 2, 3, 4] },
@@ -252,7 +261,7 @@ window.PLAN = {
 };
 
 window.PROGRESS = {
-  updated: '2026-12-11',
+  updated: '2026-12-12',
   sessions: { ali: 2, aamna: 2, together: 2 },
   streakWeeks: { ali: 0, aamna: 0 },
   prs: { ali: 0, aamna: 0 },

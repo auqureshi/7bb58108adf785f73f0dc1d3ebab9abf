@@ -100,7 +100,7 @@
       e.secondary.forEach(function (m) { w[m] = (w[m] || 0) + sets * 0.4; });
     }
     S.blocks.forEach(function (b) { b.items.forEach(function (i) { add(i.ex, i.sets); }); });
-    add(S.finisher.ex, 2);
+    if (S.finisher) add(S.finisher.ex, 2);
     var max = Math.max.apply(null, Object.keys(w).map(function (k) { return w[k]; }));
     Object.keys(w).forEach(function (k) { w[k] = w[k] / max; });
     return w;
@@ -166,7 +166,7 @@
     var ids = {};
     todayItems().forEach(function (i) { ids[i.ex] = 1; });
     S.warmup.items.concat(S.cooldown.items).forEach(function (i) { ids[i.ex] = 1; });
-    ids[S.finisher.ex] = 1;
+    if (S.finisher) ids[S.finisher.ex] = 1;
     return ids;
   }
 
@@ -209,7 +209,7 @@
     S.blocks.forEach(function (b) { h += renderBlock(b); });
 
     // Finisher
-    h += S.finisher.type === 'intervals' ? renderTimer() : renderRelay();
+    if (S.finisher) h += S.finisher.type === 'intervals' ? renderTimer() : renderRelay();
 
     // Cool-down
     h += '<div class="sec" id="cooldown"><div class="sec-head"><h2>Cool-down</h2><span class="meta">' + S.cooldown.minutes + ' min</span></div>' +
@@ -502,6 +502,7 @@
   }
 
   /* ---------- Rest timer ---------- */
+  var REST = S.restSecs || 60;
   var rest = { on: false, end: 0, raf: 0, ctl: null, ac: null };
   var CIRC = 2 * Math.PI * 30;
   function restStop() {
@@ -510,8 +511,8 @@
     if (rest.ac) { try { rest.ac.close(); } catch (e) { /* ignore */ } rest.ac = null; }
     var ring = $('#rest-ring'); ring.style.strokeDashoffset = CIRC;
     $('#rest').classList.remove('on');
-    $('#rest-label').innerHTML = 'Rest<small>60 s</small>';
-    $('#rest').setAttribute('aria-label', 'Start a 60 second rest timer');
+    $('#rest-label').innerHTML = 'Rest<small>' + REST + ' s</small>';
+    $('#rest').setAttribute('aria-label', 'Start a ' + REST + ' second rest timer');
   }
   function restStart(sec) {
     rest.on = true; rest.end = Date.now() + sec * 1000;
@@ -575,7 +576,7 @@
       lines.push(''); lines.push(a.name.toUpperCase());
       itemsOf(sess).forEach(function (it) {
         var l = stL(st, it.code, a.id), e = EX[it.ex] || { name: it.ex };
-        var name = it.variants ? it.variants[l.v || 0] : e.name;
+        var name = it.variants ? e.name + ' (' + it.variants[l.v || 0] + ')' : e.name;
         var w = String(l.w || '').trim(), unit = it.unit || 'kg';
         var blank = (unit.match(/blank = ([^)]*)\)/) || [])[1];
         var sets = (l.sets || []).filter(Boolean).length;
@@ -586,7 +587,7 @@
       var wv = (st.wrap && st.wrap[a.id]) || { hard: '?', hurt: '' };
       lines.push('- Overall: ' + wv.hard + '/10 · Hurt: ' + (String(wv.hurt || '').trim() || 'nothing'));
     });
-    lines.push(''); lines.push(finisherReport(sess, st));
+    if (sess.finisher) { lines.push(''); lines.push(finisherReport(sess, st)); }
     var cnt = function (o) { o = o || {}; return Object.keys(o).filter(function (k) { return o[k]; }).length; };
     lines.push('Warm-up: ' + cnt(st.warm) + '/' + sess.warmup.items.length + ' · Cool-down: ' + cnt(st.cool) + '/' + sess.cooldown.items.length);
     if (String(st.notes || '').trim()) { lines.push(''); lines.push('Notes: ' + st.notes.trim()); }
@@ -627,7 +628,7 @@
     var e = EX[id]; if (!e) return;
     var it = itemFor(id);
     var inWarm = S.warmup.items.concat(S.cooldown.items).filter(function (x) { return x.ex === id; })[0];
-    var rxToday = it ? ('Today: ' + it.sets + ' × ' + it.reps + ' at RPE ' + it.rpe) : (inWarm ? 'Today: ' + inWarm.dose : (S.finisher.ex === id ? 'Today: ' + S.finisher.name + (S.finisher.type === 'intervals' ? ', ' + S.finisher.sets + ' sets × ' + S.finisher.rounds + ' rounds' : ', ' + S.finisher.legs + ' × ' + S.finisher.leg) : ''));
+    var rxToday = it ? ('Today: ' + it.sets + ' × ' + it.reps + ' at RPE ' + it.rpe) : (inWarm ? 'Today: ' + inWarm.dose : (S.finisher && S.finisher.ex === id ? 'Today: ' + S.finisher.name + (S.finisher.type === 'intervals' ? ', ' + S.finisher.sets + ' sets × ' + S.finisher.rounds + ' rounds' : ', ' + S.finisher.legs + ' × ' + S.finisher.leg) : ''));
     var body = $('#sheet-body');
     body.innerHTML =
       '<div>' + demo(id) + '</div>' +
@@ -782,7 +783,7 @@
         el.innerHTML = v === 'today' ? renderToday() : v === 'moves' ? renderMoves() : renderPlan();
         rendered[v] = true;
         wireDemos(el);
-        if (v === 'today') { if (S.finisher.type === 'intervals') timerUpdate(); else relayUpdate(); }
+        if (v === 'today' && S.finisher) { if (S.finisher.type === 'intervals') timerUpdate(); else relayUpdate(); }
       }
       el.classList.toggle('on', v === view);
     });
@@ -868,7 +869,7 @@
       var card = t.closest('.pastcard'); if (card) card.remove();
       return;
     }
-    if (t.id === 'rest') { if (rest.on) restStop(); else restStart(60); return; }
+    if (t.id === 'rest') { if (rest.on) restStop(); else restStart(REST); return; }
     if (d.report !== undefined && t.hasAttribute('data-report')) { openReport(); return; }
     if (t.hasAttribute('data-copy')) {
       var ta = $('#report'), toast = $('#toast');
@@ -895,5 +896,6 @@
     if (ev.key === 'Escape' && $('#sheet').classList.contains('open')) closeSheetNav();
   });
   window.addEventListener('hashchange', route);
+  restStop();
   route();
 })();

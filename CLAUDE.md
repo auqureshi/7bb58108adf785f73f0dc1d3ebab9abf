@@ -82,6 +82,7 @@ A phone-first web app published as a private claude.ai artifact.
   and `variants: [...]` (a per-person dropdown, e.g. assisted or strict). `past` text prints as written, so include its label ("Predrag days: …", "Last time: …").
   `SESSION.note` shows under the hero, which suits a soreness check or other warning.
   For a solo session, set `SESSION.athletes: ['aamna']` (or `['ali']`) so only that person's log rows and report appear.
+- **Strength days:** `finisher: null` drops the finisher section, and `SESSION.restSecs` (e.g. 120) sets the rest-timer button.
 - **Finisher types:** `type: 'relay'` (`legs`, `leg`: a stopwatch that alternates partners), or `type: 'intervals'` (`sets`, `rounds`, `setRest`,
   `segments: [{ label, secs, rest? }]`: a beeping round timer, used for boxing and bike intervals).
 - **New session:** rewrite `SESSION` in `app/js/session.js`. Bump `S.id`, because logs are saved in the browser per id.

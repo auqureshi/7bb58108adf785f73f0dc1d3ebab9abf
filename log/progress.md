@@ -47,6 +47,7 @@ _Updated by the coach after every session. Compete with your past self, never wi
 | 4 | 2026-11-13 | W1 S4 · "Machine Day" (replaced T-C "Tag Team" at the gym) | Both | — | _not confirmed yet_ | [link](../sessions/2026-11-13_W1D4_together.md) |
 | 5 | 2026-11-21 | W2 S1 · "Shoulders & Back" (upper body, no legs, machines) | Both | — | _not confirmed yet_ | [link](../sessions/2026-11-21_W2D1_together.md) |
 | 6 | 2026-12-11 | W5 S1 · "Burn & Build" (full-body fat-loss machine circuit) | Both | — | _planned_. Restart after a gap; new fat-loss priority | [link](../sessions/2026-12-11_W5D1_together.md) |
+| 7 | 2026-12-12 | W5 S2 · Solo "Heavy Day" (strength: leg press, pull-up, DB bench, row, shoulder press) | Ali | — | _planned_ | [link](../sessions/2026-12-12_W5D2_solo-ali.md) |
 
 ---
 
