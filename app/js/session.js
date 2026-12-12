@@ -6,88 +6,112 @@ window.ATHLETES = [
 ];
 
 window.SESSION = {
-  id: '2026-12-12_W5S2_ali',
+  id: '2026-12-12_W5S2_ali_pull',
   week: 5, num: 2,
   date: '2026-12-12', dateLabel: 'Sat 12 Dec 2026',
-  title: 'Heavy Day',
+  title: 'Pull Day',
   athletes: ['ali'],
-  type: 'Solo · Ali', template: 'Strength · machines + dumbbells', phase: 'Week 5 · strength',
+  type: 'Solo · Ali', template: 'Strength · pull (back, rear shoulders, biceps)', phase: 'Week 5 · strength',
   minutes: 50, rpe: '7', restSecs: 120,
-  brief: 'Yesterday was the volume day: 12–15 reps with short rests. Today is the strength day: the same muscles, heavier, fewer reps, longer rests. Training both ways is how you get stronger and leaner at the same time. Everything here is safe to do alone, with no barbell that needs a spotter.',
-  jobs: ['Heavy leg press', 'Pull-up baseline', 'Heavy DB bench', 'Rest 2 min, lift with intent'],
-  note: 'Strength rules: before the first set of each exercise, do 2 lighter warm-up sets (about 50% × 10, then 75% × 5). Working sets stop with about 2–3 reps left. Rest 2 min: the rest button is set to 120 s today. Very sore from yesterday? Use Plan B.',
+  brief: 'Pull only: back, rear shoulders and biceps. Heavy pull-ups and rows first, then a superset for the upper back and arms, finishing with the curl-and-hammer superset from your Predrag days. Back was your strongest day with him, so this is where you start setting new numbers.',
+  jobs: ['Pull-up baseline', 'Heavy seated row', 'DB row + face pull', 'Curl + hammer superset'],
+  note: 'Strength rules: before the first set of each exercise, do 2 lighter warm-up sets (about 50% × 10, then 75% × 5). Working sets stop with about 2–3 reps left. Rest 2 min on A and B: the rest button is set to 120 s.',
   warmup: {
     minutes: 7,
-    cardio: '5 min easy bike or rower.',
+    cardio: '5 min easy rower: it warms up your back and lats.',
     items: [
-      { ex: 'band-pull-apart', dose: '× 15' },
-      { ex: 'bodyweight-squat', dose: '× 10' },
+      { ex: 'band-pull-apart', dose: '× 20' },
+      { ex: 'cat-cow', dose: '× 6' },
       { ex: 'inchworm', dose: '× 4' }
     ]
   },
   blocks: [
     {
-      id: 'A', format: 'Heavy sets', rounds: 4, minutes: 12, rest: 120,
-      how: '2 warm-up sets, then 4 working sets. Rest 2 min between working sets.',
+      id: 'A', format: 'Heavy sets', rounds: 4, minutes: 10, rest: 120,
+      how: '2 warm-up sets (assisted or a light pulldown), then 4 working sets. Rest 2 min.',
       items: [
-        { code: 'A1', ex: 'leg-press', sets: 4, reps: '6–8', rpe: '7', unit: 'kg (plates or pin)',
-          start: { ali: '60' }, past: { ali: 'Predrag days: 55 kg × 10' },
-          tip: { ali: 'Rule of thumb: about 20–25% more than yesterday’s 12–15-rep weight' } }
-      ]
-    },
-    {
-      id: 'B', format: 'Superset', rounds: 4, minutes: 15, rest: 90,
-      how: 'Pull-up, rest 90 s, DB bench, rest 90 s. That’s 1 round. Alternating lets each muscle rest while the other works.',
-      items: [
-        { code: 'B1', ex: 'pull-up', sets: 4, reps: '4–6', rpe: '7', unit: 'kg assistance (blank = strict)',
+        { code: 'A1', ex: 'pull-up', sets: 4, reps: '4–6', rpe: '7', unit: 'kg assistance (blank = strict)',
           variants: ['Strict', 'Assisted machine', 'Band-assisted', 'Slow negatives (3–5 s down)'],
           past: { ali: 'Predrag days: 5 strict × 4 sets (Mar 2022)' },
-          tip: { ali: 'Strict if you can get 4 clean reps. Otherwise use the lightest assistance that gives you 5' } },
-        { code: 'B2', ex: 'db-bench', sets: 4, reps: '6–8', rpe: '7', unit: 'kg (each DB)',
-          start: { ali: '16' }, past: { ali: 'Predrag days: barbell bench 40 kg' },
-          tip: { ali: 'Alone, dumbbells are safer than a barbell: you can set them down any time' } }
+          tip: { ali: 'Strict if you can get 4 clean reps. Otherwise use the lightest assistance that gives you 5' } }
       ]
     },
     {
-      id: 'C', format: 'Superset', rounds: 3, minutes: 10, rest: 90,
-      how: 'Seated row, rest 60–90 s, shoulder press, rest 60–90 s.',
+      id: 'B', format: 'Heavy sets', rounds: 4, minutes: 10, rest: 120,
+      how: '2 warm-up sets, then 4 heavy working sets. Rest 2 min.',
       items: [
-        { code: 'C1', ex: 'cable-row', sets: 3, reps: '8', rpe: '7', unit: 'kg',
-          start: { ali: '45' }, past: { ali: 'Predrag days: 45 kg × 12 × 3' },
-          tip: { ali: 'Heavier than yesterday. Chest tall, no rocking' } },
-        { code: 'C2', ex: 'shoulder-press-machine', sets: 3, reps: '8', rpe: '7', unit: 'kg (pin)',
-          tip: { ali: 'Yesterday’s pin plus 1–2' } }
+        { code: 'B1', ex: 'cable-row', sets: 4, reps: '6–8', rpe: '7', unit: 'kg',
+          start: { ali: '50' }, past: { ali: 'Predrag days: 45 kg × 12 × 3' },
+          tip: { ali: 'Chest tall, slight lean back, no rocking. Squeeze 1 s' } }
+      ]
+    },
+    {
+      id: 'C', format: 'Superset', rounds: 3, minutes: 12, rest: 90,
+      how: 'DB row (both sides), then face pull, then rest 90 s.',
+      items: [
+        { code: 'C1', ex: 'db-row', sets: 3, reps: '8 / side', rpe: '7', unit: 'kg',
+          start: { ali: '24' }, past: { ali: 'Your notes: 25–30 kg' },
+          tip: { ali: 'Elbow to your hip pocket, no twisting' } },
+        { code: 'C2', ex: 'face-pull', sets: 3, reps: '12–15', rpe: '7', unit: 'kg',
+          tip: { ali: 'Elbows high, pull to your forehead, pause' } }
+      ]
+    },
+    {
+      id: 'D', format: 'Superset', rounds: 3, minutes: 8, rest: 60,
+      how: 'Cable curl, straight into hammer curl, then rest 60 s. This was the Predrag superset.',
+      items: [
+        { code: 'D1', ex: 'cable-curl', sets: 3, reps: '8–10', rpe: '7', unit: 'kg',
+          tip: { ali: 'Elbows pinned, squeeze at the top, slow down' } },
+        { code: 'D2', ex: 'hammer-curl', sets: 3, reps: '10', rpe: '7', unit: 'kg (each DB)',
+          start: { ali: '10' }, past: { ali: 'Predrag days: 8 kg × 15' } }
       ]
     }
   ],
   finisher: null,
   cooldown: {
-    minutes: 4,
+    minutes: 3,
     items: [
-      { ex: 'chest-stretch', dose: '30 s / side' },
-      { ex: 'hip-flexor-stretch', dose: '30 s / side' },
-      { ex: 'childs-pose', dose: '45 s' }
+      { ex: 'childs-pose', dose: '45 s, reach to each side' },
+      { ex: 'chest-stretch', dose: '30 s / side' }
     ],
     extra: 'Optional, for the fat-loss goal: 10 min incline walk at chatting pace.'
   },
-  planB: 'Sore or short on time (30 min): Block A (3 sets) and Block B (3 rounds). Skip Block C.',
+  planB: 'Short on time (30 min): Blocks A and B, then 2 rounds of Block D.',
   swaps: [
-    ['Leg press', 'Hack squat or Smith machine squat'],
     ['Pull-up', 'Lat pulldown 4 × 6–8, heavy'],
-    ['DB bench press', 'Chest press machine, or Smith bench with the safeties set'],
     ['Seated cable row', 'Chest-supported row machine'],
-    ['Shoulder press machine', 'Seated DB shoulder press']
+    ['1-arm DB row', 'Single-arm cable row, or a row machine'],
+    ['Face pull', 'Rear-delt fly machine'],
+    ['Cable curl', 'DB curl or EZ-bar curl'],
+    ['Hammer curl', 'Rope hammer curl on the cable']
   ],
   after: [
-    'Log every working set as weight × reps. Today’s top sets become your strength baselines.',
+    'Log every working set as weight × reps. Today’s top sets become your pull baselines.',
     'Protein at every meal, and get your steps in.',
     'Send the coach the report (Build my report), plus yesterday’s if you haven’t yet.'
   ],
-  next: 'Next together session: the full-body fat-loss circuit with Aamna, using yesterday’s weights plus a little.'
+  next: 'Next solo day: Push (DB bench, shoulder press, chest press machine, lateral raises, triceps).'
 };
 
 /* Earlier sessions, kept so an unsent report can still be built from logs saved on the phone. */
 window.PAST_SESSIONS = [
+  {
+    id: '2026-12-12_W5S2_ali', week: 5, num: 2, type: 'Solo · Ali', athletes: ['ali'], dateLabel: 'Sat 12 Dec 2026', title: 'Heavy Day (switched to Pull Day)',
+    warmup: { items: [1, 2, 3] },
+    cooldown: { items: [1, 2, 3] },
+    blocks: [
+      { items: [{ code: 'A1', ex: 'leg-press', sets: 4, reps: '6–8', unit: 'kg (plates or pin)' }] },
+      { items: [
+        { code: 'B1', ex: 'pull-up', sets: 4, reps: '4–6', unit: 'kg assistance (blank = strict)', variants: ['Strict', 'Assisted machine', 'Band-assisted', 'Slow negatives (3–5 s down)'] },
+        { code: 'B2', ex: 'db-bench', sets: 4, reps: '6–8', unit: 'kg (each DB)' }
+      ] },
+      { items: [
+        { code: 'C1', ex: 'cable-row', sets: 3, reps: '8', unit: 'kg' },
+        { code: 'C2', ex: 'shoulder-press-machine', sets: 3, reps: '8', unit: 'kg (pin)' }
+      ] }
+    ],
+    finisher: null
+  },
   {
     id: '2026-12-11_W5S1', week: 5, num: 1, type: 'Together', dateLabel: 'Fri 11 Dec 2026', title: 'Burn & Build',
     warmup: { items: [1, 2, 3] },
