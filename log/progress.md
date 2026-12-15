@@ -48,6 +48,7 @@ _Updated by the coach after every session. Compete with your past self, never wi
 | 5 | 2026-11-21 | W2 S1 · "Shoulders & Back" (upper body, no legs, machines) | Both | — | _not confirmed yet_ | [link](../sessions/2026-11-21_W2D1_together.md) |
 | 6 | 2026-12-11 | W5 S1 · "Burn & Build" (full-body fat-loss machine circuit) | Both | — | _planned_. Restart after a gap; new fat-loss priority | [link](../sessions/2026-12-11_W5D1_together.md) |
 | 7 | 2026-12-12 | W5 S2 · Solo "Pull Day" (strength: pull-up, heavy row, DB row + face pull, curl + hammer). Replaced "Heavy Day" at Ali's request | Ali | — | _planned_ | [link](../sessions/2026-12-12_W5D2_solo-ali.md) |
+| 8 | 2026-12-15 | W6 S1 · Solo "Push Day" (DB bench, shoulder press machine, fly + lateral raise, pushdown + overhead extension) | Ali | — | _planned_ | [link](../sessions/2026-12-15_W6D1_solo-ali.md) |
 
 ---
 

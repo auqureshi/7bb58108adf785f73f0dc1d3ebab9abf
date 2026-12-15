@@ -633,3 +633,31 @@ Object.assign(window.EXERCISES, {
     life: 'A stronger heart and lungs.'
   }
 });
+
+/* ---------- Push-day machines (added 15 Dec) ---------- */
+Object.assign(window.EXERCISES, {
+  'pec-deck': {
+    name: 'Pec Deck (Fly Machine)', pattern: 'Chest fly (machine)', equipment: 'Pec deck / fly machine', kind: 'strength',
+    primary: ['chest'], secondary: ['front-deltoids'],
+    goals: ['strong'],
+    what: 'Seated with your arms out wide, you bring the handles together in front of your chest in a hugging motion, then open back up slowly.',
+    why: 'It isolates the chest without your triceps limiting you, so it’s a great follow-up to pressing for chest size and shape.',
+    cues: ['Seat height so the handles are at mid-chest', 'Slight bend in your elbows, kept the same throughout', 'Squeeze the handles together and hold 1 s', 'Open slowly until you feel a stretch, not further'],
+    mistakes: ['Letting the weight pull your arms too far back', 'Turning it into a press by bending your elbows'],
+    easier: 'Lighter, smaller range.', harder: 'Pause 2 s with the handles together.',
+    life: 'A strong, well-built chest.',
+    predrag: 'Predrag’s cue: keep the handles in line with your chest, and slightly low.'
+  },
+  'overhead-triceps': {
+    name: 'Overhead Cable Triceps Extension', pattern: 'Arms', equipment: 'Cable + rope', kind: 'strength',
+    primary: ['triceps'], secondary: [],
+    goals: ['strong'],
+    what: 'Facing away from a cable with a rope held behind your head, you straighten your arms overhead, then bend them back slowly.',
+    why: 'Working the triceps with your arms overhead trains the long head that pushdowns miss, which adds the most size to the back of the arm.',
+    cues: ['Staggered stance, slight lean forward', 'Elbows point forward and stay close to your head', 'Straighten your arms fully, spread the rope at the top', 'Lower slowly behind your head'],
+    mistakes: ['Elbows flaring wide', 'Arching your lower back'],
+    easier: 'Lighter.', harder: 'Slow 3-second lowering.',
+    life: 'Pushing things overhead.',
+    predrag: 'You did "triceps over head" with Predrag on 14 March 2022.'
+  }
+});

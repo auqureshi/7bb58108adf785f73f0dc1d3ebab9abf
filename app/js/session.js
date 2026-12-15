@@ -6,64 +6,63 @@ window.ATHLETES = [
 ];
 
 window.SESSION = {
-  id: '2026-12-12_W5S2_ali_pull',
-  week: 5, num: 2,
-  date: '2026-12-12', dateLabel: 'Sat 12 Dec 2026',
-  title: 'Pull Day',
+  id: '2026-12-15_W6S1_ali_push',
+  week: 6, num: 1,
+  date: '2026-12-15', dateLabel: 'Tue 15 Dec 2026',
+  title: 'Push Day',
   athletes: ['ali'],
-  type: 'Solo · Ali', template: 'Strength · pull (back, rear shoulders, biceps)', phase: 'Week 5 · strength',
+  type: 'Solo · Ali', template: 'Strength · push (chest, shoulders, triceps)', phase: 'Week 6 · strength',
   minutes: 50, rpe: '7', restSecs: 120,
-  brief: 'Pull only: back, rear shoulders and biceps. Heavy pull-ups and rows first, then a superset for the upper back and arms, finishing with the curl-and-hammer superset from your Predrag days. Back was your strongest day with him, so this is where you start setting new numbers.',
-  jobs: ['Pull-up baseline', 'Heavy seated row', 'DB row + face pull', 'Curl + hammer superset'],
+  brief: 'Push only: chest, shoulders and triceps. Two heavy presses first, then a chest-and-shoulder superset, then a triceps superset. The fly machine and overhead triceps are both from your Predrag days. Everything is safe to do alone.',
+  jobs: ['Heavy DB bench', 'Heavy shoulder press', 'Fly + side raises', 'Triceps superset'],
   note: 'Strength rules: before the first set of each exercise, do 2 lighter warm-up sets (about 50% × 10, then 75% × 5). Working sets stop with about 2–3 reps left. Rest 2 min on A and B: the rest button is set to 120 s.',
   warmup: {
     minutes: 7,
-    cardio: '5 min easy rower: it warms up your back and lats.',
+    cardio: '5 min easy bike or cross-trainer.',
     items: [
       { ex: 'band-pull-apart', dose: '× 20' },
-      { ex: 'cat-cow', dose: '× 6' },
-      { ex: 'inchworm', dose: '× 4' }
+      { ex: 'inchworm', dose: '× 4, add a push-up' },
+      { ex: 'cat-cow', dose: '× 6' }
     ]
   },
   blocks: [
     {
-      id: 'A', format: 'Heavy sets', rounds: 4, minutes: 10, rest: 120,
-      how: '2 warm-up sets (assisted or a light pulldown), then 4 working sets. Rest 2 min.',
+      id: 'A', format: 'Heavy sets', rounds: 4, minutes: 12, rest: 120,
+      how: '2 warm-up sets, then 4 working sets. Rest 2 min.',
       items: [
-        { code: 'A1', ex: 'pull-up', sets: 4, reps: '4–6', rpe: '7', unit: 'kg assistance (blank = strict)',
-          variants: ['Strict', 'Assisted machine', 'Band-assisted', 'Slow negatives (3–5 s down)'],
-          past: { ali: 'Predrag days: 5 strict × 4 sets (Mar 2022)' },
-          tip: { ali: 'Strict if you can get 4 clean reps. Otherwise use the lightest assistance that gives you 5' } }
+        { code: 'A1', ex: 'db-bench', sets: 4, reps: '6–8', rpe: '7', unit: 'kg (each DB)',
+          start: { ali: '16' }, past: { ali: 'Predrag days: barbell bench 40 kg' },
+          tip: { ali: 'If 8 reps leave more than 3 in the tank, go up a pair next set' } }
       ]
     },
     {
       id: 'B', format: 'Heavy sets', rounds: 4, minutes: 10, rest: 120,
-      how: '2 warm-up sets, then 4 heavy working sets. Rest 2 min.',
+      how: '1–2 warm-up sets, then 4 working sets. Rest 2 min.',
       items: [
-        { code: 'B1', ex: 'cable-row', sets: 4, reps: '6–8', rpe: '7', unit: 'kg',
-          start: { ali: '50' }, past: { ali: 'Predrag days: 45 kg × 12 × 3' },
-          tip: { ali: 'Chest tall, slight lean back, no rocking. Squeeze 1 s' } }
+        { code: 'B1', ex: 'shoulder-press-machine', sets: 4, reps: '6–8', rpe: '7', unit: 'kg (pin)',
+          past: { ali: 'Predrag days: barbell press ~30 kg × 4 sets' },
+          tip: { ali: 'Back flat on the pad. Press up without shrugging' } }
       ]
     },
     {
-      id: 'C', format: 'Superset', rounds: 3, minutes: 12, rest: 90,
-      how: 'DB row (both sides), then face pull, then rest 90 s.',
+      id: 'C', format: 'Superset', rounds: 3, minutes: 10, rest: 75,
+      how: 'Fly machine, straight into lateral raises, then rest 60–90 s.',
       items: [
-        { code: 'C1', ex: 'db-row', sets: 3, reps: '8 / side', rpe: '7', unit: 'kg',
-          start: { ali: '24' }, past: { ali: 'Your notes: 25–30 kg' },
-          tip: { ali: 'Elbow to your hip pocket, no twisting' } },
-        { code: 'C2', ex: 'face-pull', sets: 3, reps: '12–15', rpe: '7', unit: 'kg',
-          tip: { ali: 'Elbows high, pull to your forehead, pause' } }
+        { code: 'C1', ex: 'pec-deck', sets: 3, reps: '12', rpe: '7', unit: 'kg (pin)',
+          tip: { ali: 'Squeeze 1 s with the handles together, open slowly' } },
+        { code: 'C2', ex: 'lateral-raise', sets: 3, reps: '12–15', rpe: '7', unit: 'kg (each DB)',
+          start: { ali: '6' }, past: { ali: 'Predrag days: 4 kg × 15, elbows up' } }
       ]
     },
     {
       id: 'D', format: 'Superset', rounds: 3, minutes: 8, rest: 60,
-      how: 'Cable curl, straight into hammer curl, then rest 60 s. This was the Predrag superset.',
+      how: 'Pushdown, straight into the overhead extension, then rest 60 s.',
       items: [
-        { code: 'D1', ex: 'cable-curl', sets: 3, reps: '8–10', rpe: '7', unit: 'kg',
-          tip: { ali: 'Elbows pinned, squeeze at the top, slow down' } },
-        { code: 'D2', ex: 'hammer-curl', sets: 3, reps: '10', rpe: '7', unit: 'kg (each DB)',
-          start: { ali: '10' }, past: { ali: 'Predrag days: 8 kg × 15' } }
+        { code: 'D1', ex: 'triceps-pushdown', sets: 3, reps: '10–12', rpe: '7', unit: 'kg',
+          past: { ali: 'Predrag days: pushdown 11 kg' },
+          tip: { ali: 'Elbows pinned to your sides, squeeze at the bottom' } },
+        { code: 'D2', ex: 'overhead-triceps', sets: 3, reps: '12', rpe: '7', unit: 'kg',
+          tip: { ali: 'Elbows forward, close to your head' } }
       ]
     }
   ],
@@ -71,30 +70,48 @@ window.SESSION = {
   cooldown: {
     minutes: 3,
     items: [
-      { ex: 'childs-pose', dose: '45 s, reach to each side' },
-      { ex: 'chest-stretch', dose: '30 s / side' }
+      { ex: 'chest-stretch', dose: '30 s / side' },
+      { ex: 'childs-pose', dose: '45 s' }
     ],
     extra: 'Optional, for the fat-loss goal: 10 min incline walk at chatting pace.'
   },
   planB: 'Short on time (30 min): Blocks A and B, then 2 rounds of Block D.',
   swaps: [
-    ['Pull-up', 'Lat pulldown 4 × 6–8, heavy'],
-    ['Seated cable row', 'Chest-supported row machine'],
-    ['1-arm DB row', 'Single-arm cable row, or a row machine'],
-    ['Face pull', 'Rear-delt fly machine'],
-    ['Cable curl', 'DB curl or EZ-bar curl'],
-    ['Hammer curl', 'Rope hammer curl on the cable']
+    ['DB bench press', 'Chest press machine, or Smith bench with the safeties set'],
+    ['Shoulder press machine', 'Seated DB shoulder press'],
+    ['Pec deck', 'Cable fly (crossover)'],
+    ['Lateral raise (DB)', 'Cable or machine lateral raise'],
+    ['Triceps pushdown', 'Triceps dip machine'],
+    ['Overhead triceps extension', 'Single DB overhead extension, held with both hands']
   ],
   after: [
-    'Log every working set as weight × reps. Today’s top sets become your pull baselines.',
+    'Log every working set as weight × reps. Today’s top sets become your push baselines.',
     'Protein at every meal, and get your steps in.',
-    'Send the coach the report (Build my report), plus yesterday’s if you haven’t yet.'
+    'Send the coach the report (Build my report), and Saturday’s Pull Day report if you haven’t yet.'
   ],
-  next: 'Next solo day: Push (DB bench, shoulder press, chest press machine, lateral raises, triceps).'
+  next: 'Next: a together session with Aamna (full-body fat-loss circuit) or a solo leg day.'
 };
 
 /* Earlier sessions, kept so an unsent report can still be built from logs saved on the phone. */
 window.PAST_SESSIONS = [
+  {
+    id: '2026-12-12_W5S2_ali_pull', week: 5, num: 2, type: 'Solo · Ali', athletes: ['ali'], dateLabel: 'Sat 12 Dec 2026', title: 'Pull Day',
+    warmup: { items: [1, 2, 3] },
+    cooldown: { items: [1, 2] },
+    blocks: [
+      { items: [{ code: 'A1', ex: 'pull-up', sets: 4, reps: '4–6', unit: 'kg assistance (blank = strict)', variants: ['Strict', 'Assisted machine', 'Band-assisted', 'Slow negatives (3–5 s down)'] }] },
+      { items: [{ code: 'B1', ex: 'cable-row', sets: 4, reps: '6–8', unit: 'kg' }] },
+      { items: [
+        { code: 'C1', ex: 'db-row', sets: 3, reps: '8 / side', unit: 'kg' },
+        { code: 'C2', ex: 'face-pull', sets: 3, reps: '12–15', unit: 'kg' }
+      ] },
+      { items: [
+        { code: 'D1', ex: 'cable-curl', sets: 3, reps: '8–10', unit: 'kg' },
+        { code: 'D2', ex: 'hammer-curl', sets: 3, reps: '10', unit: 'kg (each DB)' }
+      ] }
+    ],
+    finisher: null
+  },
   {
     id: '2026-12-12_W5S2_ali', week: 5, num: 2, type: 'Solo · Ali', athletes: ['ali'], dateLabel: 'Sat 12 Dec 2026', title: 'Heavy Day (switched to Pull Day)',
     warmup: { items: [1, 2, 3] },
@@ -258,7 +275,7 @@ window.PAST_SESSIONS = [
 ];
 
 window.PLAN = {
-  currentWeek: 5,
+  currentWeek: 6,
   weeks: [
     { w: 1, dates: '7–15 Nov', phase: 'reentry', note: 'Kickoff · RPE 6' },
     { w: 2, dates: '16–22 Nov', phase: 'reentry', note: 'RPE 7 · benchmarks' },
@@ -285,7 +302,7 @@ window.PLAN = {
 };
 
 window.PROGRESS = {
-  updated: '2026-12-12',
+  updated: '2026-12-15',
   sessions: { ali: 2, aamna: 2, together: 2 },
   streakWeeks: { ali: 0, aamna: 0 },
   prs: { ali: 0, aamna: 0 },
