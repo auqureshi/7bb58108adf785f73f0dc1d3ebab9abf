@@ -661,3 +661,30 @@ Object.assign(window.EXERCISES, {
     predrag: 'You did "triceps over head" with Predrag on 14 March 2022.'
   }
 });
+
+/* ---------- Leg-day machines (added 17 Dec) ---------- */
+Object.assign(window.EXERCISES, {
+  'leg-extension': {
+    name: 'Leg Extension', pattern: 'Quads (machine)', equipment: 'Leg extension machine', kind: 'strength',
+    primary: ['quadriceps'], secondary: [],
+    goals: ['strong'],
+    what: 'Seated with the pad on your shins, you straighten your knees to lift the pad, then lower it slowly.',
+    why: 'It isolates the quads, which builds the front of your thighs and supports your knees for squats, stairs and sport.',
+    cues: ['Knees lined up with the machine\u2019s pivot', 'Pad just above your ankles', 'Straighten fully and squeeze 1 s', 'Lower over 2–3 seconds'],
+    mistakes: ['Swinging the weight up', 'Letting it crash down'],
+    easier: 'Lighter, or a smaller range.', harder: 'Single leg, or a 2 s squeeze at the top.',
+    life: 'Strong knees for stairs and getting up.',
+    predrag: 'Predrag days: 32 kg × 15 × 3 (24 Dec 2021).'
+  },
+  'calf-press': {
+    name: 'Calf Press (on the leg press)', pattern: 'Calves (machine)', equipment: 'Leg press machine', kind: 'strength',
+    primary: ['calves'], secondary: [],
+    goals: ['strong', 'functional'],
+    what: 'On the leg press with only the balls of your feet on the platform edge, you push the platform away with your ankles, then lower for a stretch.',
+    why: 'Strong calves help your ankles, your walking and running, and the shape of your lower legs.',
+    cues: ['Balls of your feet on the bottom edge of the platform', 'Knees straight but not locked', 'Push as high as you can onto your toes, hold 1 s', 'Lower slowly into a full stretch'],
+    mistakes: ['Bouncing', 'Bending your knees to help'],
+    easier: 'Lighter.', harder: 'Pause 2 s at the bottom stretch.',
+    life: 'Springy, injury-resistant ankles.'
+  }
+});

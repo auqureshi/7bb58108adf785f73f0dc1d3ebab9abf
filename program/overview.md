@@ -55,7 +55,7 @@ Ali and Aamna asked to **lose weight**. Combined with the machine preference, th
 Reference session: `sessions/2026-12-11_W5D1_together.md`.
 
 **Ali's solo days (from 12 Dec):** single-focus strength splits that rotate **Pull → Push → Legs**, at 4 × 4–8 heavy then 3 × 10–15 accessories, with 2-min rests on the main lifts.
-References: `sessions/2026-12-12_W5D2_solo-ali.md` (Pull) and `sessions/2026-12-15_W6D1_solo-ali.md` (Push). Together days stay full-body fat-loss circuits.
+References: `sessions/2026-12-12_W5D2_solo-ali.md` (Pull), `sessions/2026-12-15_W6D1_solo-ali.md` (Push) and `sessions/2026-12-17_W6D2_solo-ali.md` (Legs). Together days stay full-body fat-loss circuits.
 
 ## Weekly structure
 

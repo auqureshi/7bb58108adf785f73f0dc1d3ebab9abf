@@ -6,23 +6,23 @@ window.ATHLETES = [
 ];
 
 window.SESSION = {
-  id: '2026-12-15_W6S1_ali_push',
-  week: 6, num: 1,
-  date: '2026-12-15', dateLabel: 'Tue 15 Dec 2026',
-  title: 'Push Day',
+  id: '2026-12-17_W6S2_ali_legs',
+  week: 6, num: 2,
+  date: '2026-12-17', dateLabel: 'Thu 17 Dec 2026',
+  title: 'Leg Day',
   athletes: ['ali'],
-  type: 'Solo · Ali', template: 'Strength · push (chest, shoulders, triceps)', phase: 'Week 6 · strength',
+  type: 'Solo · Ali', template: 'Strength · legs (quads, hamstrings, glutes, calves)', phase: 'Week 6 · strength',
   minutes: 50, rpe: '7', restSecs: 120,
-  brief: 'Push only: chest, shoulders and triceps. Two heavy presses first, then a chest-and-shoulder superset, then a triceps superset. The fly machine and overhead triceps are both from your Predrag days. Everything is safe to do alone.',
-  jobs: ['Heavy DB bench', 'Heavy shoulder press', 'Fly + side raises', 'Triceps superset'],
+  brief: 'Pull and Push are done, so today completes the rotation: Legs. A heavy leg press and dumbbell RDLs first, then the leg extension and leg curl you did with Predrag, finishing with calves. Legs are your biggest muscles, so this is also the day that burns the most energy, which helps the fat-loss goal.',
+  jobs: ['Heavy leg press', 'DB RDL for hamstrings and glutes', 'Leg extension + leg curl', 'Calves to finish'],
   note: 'Strength rules: before the first set of each exercise, do 2 lighter warm-up sets (about 50% × 10, then 75% × 5). Working sets stop with about 2–3 reps left. Rest 2 min on A and B: the rest button is set to 120 s.',
   warmup: {
     minutes: 7,
-    cardio: '5 min easy bike or cross-trainer.',
+    cardio: '5 min easy bike.',
     items: [
-      { ex: 'band-pull-apart', dose: '× 20' },
-      { ex: 'inchworm', dose: '× 4, add a push-up' },
-      { ex: 'cat-cow', dose: '× 6' }
+      { ex: 'bodyweight-squat', dose: '× 10, slow' },
+      { ex: 'glute-bridge', dose: '× 12' },
+      { ex: 'worlds-greatest-stretch', dose: '3 / side' }
     ]
   },
   blocks: [
@@ -30,70 +30,85 @@ window.SESSION = {
       id: 'A', format: 'Heavy sets', rounds: 4, minutes: 12, rest: 120,
       how: '2 warm-up sets, then 4 working sets. Rest 2 min.',
       items: [
-        { code: 'A1', ex: 'db-bench', sets: 4, reps: '6–8', rpe: '7', unit: 'kg (each DB)',
-          start: { ali: '16' }, past: { ali: 'Predrag days: barbell bench 40 kg' },
-          tip: { ali: 'If 8 reps leave more than 3 in the tank, go up a pair next set' } }
+        { code: 'A1', ex: 'leg-press', sets: 4, reps: '6–8', rpe: '7', unit: 'kg (plates or pin)',
+          start: { ali: '60' }, past: { ali: 'Predrag days: 55 kg × 10, then 45 kg × 15' },
+          tip: { ali: 'About 20–25% heavier than your 12–15-rep weight from 11 Dec' } }
       ]
     },
     {
-      id: 'B', format: 'Heavy sets', rounds: 4, minutes: 10, rest: 120,
-      how: '1–2 warm-up sets, then 4 working sets. Rest 2 min.',
+      id: 'B', format: 'Heavy sets', rounds: 3, minutes: 9, rest: 120,
+      how: '1 warm-up set, then 3 working sets. Rest 2 min.',
       items: [
-        { code: 'B1', ex: 'shoulder-press-machine', sets: 4, reps: '6–8', rpe: '7', unit: 'kg (pin)',
-          past: { ali: 'Predrag days: barbell press ~30 kg × 4 sets' },
-          tip: { ali: 'Back flat on the pad. Press up without shrugging' } }
+        { code: 'B1', ex: 'db-rdl', sets: 3, reps: '8', rpe: '7', unit: 'kg (each DB)',
+          start: { ali: '18' }, past: { ali: 'Predrag days: 16 kg floor hinge' },
+          tip: { ali: 'Hips back, dumbbells to mid-shin, flat back. Stand tall by squeezing your glutes' } }
       ]
     },
     {
       id: 'C', format: 'Superset', rounds: 3, minutes: 10, rest: 75,
-      how: 'Fly machine, straight into lateral raises, then rest 60–90 s.',
+      how: 'Leg extension, straight into leg curl, then rest 60–90 s.',
       items: [
-        { code: 'C1', ex: 'pec-deck', sets: 3, reps: '12', rpe: '7', unit: 'kg (pin)',
-          tip: { ali: 'Squeeze 1 s with the handles together, open slowly' } },
-        { code: 'C2', ex: 'lateral-raise', sets: 3, reps: '12–15', rpe: '7', unit: 'kg (each DB)',
-          start: { ali: '6' }, past: { ali: 'Predrag days: 4 kg × 15, elbows up' } }
+        { code: 'C1', ex: 'leg-extension', sets: 3, reps: '12', rpe: '7', unit: 'kg (pin)',
+          start: { ali: '30' }, past: { ali: 'Predrag days: 32 kg × 15 × 3' },
+          tip: { ali: 'Squeeze 1 s at the top, lower slowly' } },
+        { code: 'C2', ex: 'leg-curl', sets: 3, reps: '12', rpe: '7', unit: 'kg (pin)',
+          tip: { ali: 'Your 11 Dec pin, or one up. Squeeze 1 s' } }
       ]
     },
     {
-      id: 'D', format: 'Superset', rounds: 3, minutes: 8, rest: 60,
-      how: 'Pushdown, straight into the overhead extension, then rest 60 s.',
+      id: 'D', format: 'Finish', rounds: 3, minutes: 5, rest: 45,
+      how: 'Calf press on the leg press. Rest 45 s.',
       items: [
-        { code: 'D1', ex: 'triceps-pushdown', sets: 3, reps: '10–12', rpe: '7', unit: 'kg',
-          past: { ali: 'Predrag days: pushdown 11 kg' },
-          tip: { ali: 'Elbows pinned to your sides, squeeze at the bottom' } },
-        { code: 'D2', ex: 'overhead-triceps', sets: 3, reps: '12', rpe: '7', unit: 'kg',
-          tip: { ali: 'Elbows forward, close to your head' } }
+        { code: 'D1', ex: 'calf-press', sets: 3, reps: '15', rpe: '7', unit: 'kg',
+          tip: { ali: 'Full stretch at the bottom, hold 1 s at the top. No bouncing' } }
       ]
     }
   ],
   finisher: null,
   cooldown: {
-    minutes: 3,
+    minutes: 4,
     items: [
-      { ex: 'chest-stretch', dose: '30 s / side' },
+      { ex: 'hip-flexor-stretch', dose: '45 s / side' },
       { ex: 'childs-pose', dose: '45 s' }
     ],
-    extra: 'Optional, for the fat-loss goal: 10 min incline walk at chatting pace.'
+    extra: 'Optional, for the fat-loss goal: 10 min easy incline walk. It also helps your legs recover.'
   },
-  planB: 'Short on time (30 min): Blocks A and B, then 2 rounds of Block D.',
+  planB: 'Short on time (30 min): Blocks A and B, then 2 rounds of Block C.',
   swaps: [
-    ['DB bench press', 'Chest press machine, or Smith bench with the safeties set'],
-    ['Shoulder press machine', 'Seated DB shoulder press'],
-    ['Pec deck', 'Cable fly (crossover)'],
-    ['Lateral raise (DB)', 'Cable or machine lateral raise'],
-    ['Triceps pushdown', 'Triceps dip machine'],
-    ['Overhead triceps extension', 'Single DB overhead extension, held with both hands']
+    ['Leg press', 'Hack squat or Smith machine squat'],
+    ['DB Romanian deadlift', 'Back extension 3 × 12, or a cable pull-through'],
+    ['Leg extension', 'Goblet squat 3 × 12'],
+    ['Leg curl', 'Lying leg curl'],
+    ['Calf press', 'Standing calf raise machine, or Smith calf raises']
   ],
   after: [
-    'Log every working set as weight × reps. Today’s top sets become your push baselines.',
-    'Protein at every meal, and get your steps in.',
-    'Send the coach the report (Build my report), and Saturday’s Pull Day report if you haven’t yet.'
+    'Log every working set as weight × reps. Today\u2019s top sets become your leg baselines.',
+    'Expect some leg soreness for 1–2 days. Walking helps.',
+    'Send the coach the reports from Pull, Push and today (Build my report). The weights you log set your next targets.'
   ],
-  next: 'Next: a together session with Aamna (full-body fat-loss circuit) or a solo leg day.'
+  next: 'Next: a together session with Aamna (full-body fat-loss circuit), then the solo rotation starts again with Pull.'
 };
 
 /* Earlier sessions, kept so an unsent report can still be built from logs saved on the phone. */
 window.PAST_SESSIONS = [
+  {
+    id: '2026-12-15_W6S1_ali_push', week: 6, num: 1, type: 'Solo · Ali', athletes: ['ali'], dateLabel: 'Tue 15 Dec 2026', title: 'Push Day',
+    warmup: { items: [1, 2, 3] },
+    cooldown: { items: [1, 2] },
+    blocks: [
+      { items: [{ code: 'A1', ex: 'db-bench', sets: 4, reps: '6–8', unit: 'kg (each DB)' }] },
+      { items: [{ code: 'B1', ex: 'shoulder-press-machine', sets: 4, reps: '6–8', unit: 'kg (pin)' }] },
+      { items: [
+        { code: 'C1', ex: 'pec-deck', sets: 3, reps: '12', unit: 'kg (pin)' },
+        { code: 'C2', ex: 'lateral-raise', sets: 3, reps: '12–15', unit: 'kg (each DB)' }
+      ] },
+      { items: [
+        { code: 'D1', ex: 'triceps-pushdown', sets: 3, reps: '10–12', unit: 'kg' },
+        { code: 'D2', ex: 'overhead-triceps', sets: 3, reps: '12', unit: 'kg' }
+      ] }
+    ],
+    finisher: null
+  },
   {
     id: '2026-12-12_W5S2_ali_pull', week: 5, num: 2, type: 'Solo · Ali', athletes: ['ali'], dateLabel: 'Sat 12 Dec 2026', title: 'Pull Day',
     warmup: { items: [1, 2, 3] },
@@ -302,7 +317,7 @@ window.PLAN = {
 };
 
 window.PROGRESS = {
-  updated: '2026-12-15',
+  updated: '2026-12-17',
   sessions: { ali: 2, aamna: 2, together: 2 },
   streakWeeks: { ali: 0, aamna: 0 },
   prs: { ali: 0, aamna: 0 },
