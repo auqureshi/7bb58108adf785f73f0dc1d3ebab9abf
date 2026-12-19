@@ -688,3 +688,19 @@ Object.assign(window.EXERCISES, {
     life: 'Springy, injury-resistant ankles.'
   }
 });
+
+/* ---------- Added 19 Dec ---------- */
+Object.assign(window.EXERCISES, {
+  'rear-delt-fly': {
+    name: 'Rear-Delt Fly Machine', pattern: 'Rear shoulders (machine)', equipment: 'Pec deck, facing the pad', kind: 'strength',
+    primary: ['back-deltoids'], secondary: ['upper-back', 'trapezius'],
+    goals: ['strong', 'functional'],
+    what: 'Facing the pec-deck pad, you push the handles out and back in a wide arc, squeezing your shoulder blades, then return slowly.',
+    why: 'It builds the back of your shoulders and upper back, which improves posture and balances all the pressing.',
+    cues: ['Chest against the pad, handles at shoulder height', 'Slight bend in your elbows', 'Sweep out and back, squeeze 1 s', 'Return slowly'],
+    mistakes: ['Shrugging your shoulders up', 'Swinging with your body'],
+    easier: 'Lighter.', harder: 'Pause 2 s at the back.',
+    life: 'Upright posture and healthy shoulders.',
+    predrag: 'Predrag days: machine back fly 40 kg × 12 × 4 (4 Dec 2022).'
+  }
+});
